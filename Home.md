@@ -1,7 +1,7 @@
 <img src="https://raw.githubusercontent.com/Taritsyn/BundleTransformer/master/images/BundleTransformer_Logo.png" width="435" height="128" alt="Bundle Transformer logo" />
 
  * [Before you read](/Taritsyn/BundleTransformer/wiki/Before-you-read)
- * Examples of usage
+ * [Examples of usage](/Taritsyn/BundleTransformer/wiki/Examples-of-usage)
  * Configuration settings
  * Debugging HTTP-handlers
  * Translators
