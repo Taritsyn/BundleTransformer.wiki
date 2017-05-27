@@ -1,0 +1,26 @@
+<img src="https://raw.githubusercontent.com/Taritsyn/BundleTransformer/master/images/BundleTransformer_Logo.png" width="435" height="128" alt="Bundle Transformer logo" />
+
+ * Before you read
+ * Examples of usage
+ * Configuration settings
+ * Debugging HTTP-handlers
+ * Translators
+   * LESS
+   * Sass and SCSS
+   * CoffeeScript
+   * TypeScript
+   * Hogan
+   * Handlebars
+ * Postprocessors
+   * Autoprefixer
+ * Minifiers
+   * Microsoft Ajax
+   * YUI
+   * Closure
+   * JSMin
+   * Packer
+   * UglifyJS
+   * CSSO
+   * WebGrease
+   * Clean-css
+ * Additional reading and resources
