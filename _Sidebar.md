@@ -1,5 +1,5 @@
  * [Before you read](/Taritsyn/BundleTransformer/wiki/Before-you-read)
- * Examples of usage
+ * [Examples of usage](/Taritsyn/BundleTransformer/wiki/Examples-of-usage)
  * Configuration settings
  * Debugging HTTP-handlers
  * Translators
