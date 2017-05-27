@@ -5,7 +5,7 @@
  * [Configuration settings](/Taritsyn/BundleTransformer/wiki/Configuration-settings)
  * [Debugging HTTP-handlers](/Taritsyn/BundleTransformer/wiki/Debugging-HTTP-handlers)
  * Translators
-   * LESS
+   * [LESS](/Taritsyn/BundleTransformer/wiki/Bundle-Transformer:-LESS)
    * Sass and SCSS
    * CoffeeScript
    * TypeScript
