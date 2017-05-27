@@ -2,7 +2,7 @@
 
  * [Before you read](/Taritsyn/BundleTransformer/wiki/Before-you-read)
  * [Examples of usage](/Taritsyn/BundleTransformer/wiki/Examples-of-usage)
- * Configuration settings
+ * [Configuration settings](/Taritsyn/BundleTransformer/wiki/Configuration-settings)
  * Debugging HTTP-handlers
  * Translators
    * LESS
