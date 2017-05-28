@@ -7,7 +7,7 @@
  * Translators
    * [LESS](/Taritsyn/BundleTransformer/wiki/Bundle-Transformer:-LESS)
    * [Sass and SCSS](/Taritsyn/BundleTransformer/wiki/Bundle-Transformer:-Sass-and-SCSS)
-   * CoffeeScript
+   * [CoffeeScript](/Taritsyn/BundleTransformer/wiki/Bundle-Transformer:-CoffeeScript)
    * TypeScript
    * Hogan
    * Handlebars
