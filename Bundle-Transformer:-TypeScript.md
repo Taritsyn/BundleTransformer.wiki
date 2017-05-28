@@ -24,7 +24,7 @@ module TranslatorBadges {
 }
 ```
 
-If you are add TypeScript-files to the bundle by using the `IncludeDirectory` method, then I recommend you to use instance of the `ScriptDependencyOrderer` class from the [Arraybracket.Bundling](http://github.com/arraybracket/bundling) project as a bundle orderer:
+If you are add TypeScript-files to the bundle by using the `IncludeDirectory` method, then I recommend you to use instance of the `ScriptDependencyOrderer` class from the [Arraybracket.Bundling](https://github.com/ander-nz/bundling) project as a bundle orderer:
 
 ```csharp
 namespace BundleTransformer.Example.Mvc
