@@ -10,7 +10,7 @@
    * [CoffeeScript](/Taritsyn/BundleTransformer/wiki/Bundle-Transformer:-CoffeeScript)
    * [TypeScript](/Taritsyn/BundleTransformer/wiki/Bundle-Transformer:-TypeScript)
    * [Hogan](/Taritsyn/BundleTransformer/wiki/Bundle-Transformer:-Hogan)
-   * Handlebars
+   * [Handlebars](/Taritsyn/BundleTransformer/wiki/Bundle-Transformer:-Handlebars)
  * Postprocessors
    * Autoprefixer
  * Minifiers
