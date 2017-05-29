@@ -13,7 +13,7 @@
    * [Autoprefixer](/Taritsyn/BundleTransformer/wiki/Bundle-Transformer:-Autoprefixer)
  * Minifiers
    * [Microsoft Ajax](/Taritsyn/BundleTransformer/wiki/Bundle-Transformer:-Microsoft-Ajax)
-   * YUI
+   * [YUI](/Taritsyn/BundleTransformer/wiki/Bundle-Transformer:-YUI)
    * Closure
    * JSMin
    * Packer
