@@ -9,7 +9,7 @@
    * [Sass and SCSS](/Taritsyn/BundleTransformer/wiki/Bundle-Transformer:-Sass-and-SCSS)
    * [CoffeeScript](/Taritsyn/BundleTransformer/wiki/Bundle-Transformer:-CoffeeScript)
    * [TypeScript](/Taritsyn/BundleTransformer/wiki/Bundle-Transformer:-TypeScript)
-   * Hogan
+   * [Hogan](/Taritsyn/BundleTransformer/wiki/Bundle-Transformer:-Hogan)
    * Handlebars
  * Postprocessors
    * Autoprefixer
