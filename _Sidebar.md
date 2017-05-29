@@ -10,7 +10,7 @@
    * [Hogan](/Taritsyn/BundleTransformer/wiki/Bundle-Transformer:-Hogan)
    * [Handlebars](/Taritsyn/BundleTransformer/wiki/Bundle-Transformer:-Handlebars)
  * [Postprocessors](/Taritsyn/BundleTransformer/wiki/Postprocessors)
-   * Autoprefixer
+   * [Autoprefixer](/Taritsyn/BundleTransformer/wiki/Bundle-Transformer:-Autoprefixer)
  * Minifiers
    * Microsoft Ajax
    * YUI
