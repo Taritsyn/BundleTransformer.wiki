@@ -9,7 +9,7 @@
    * [TypeScript](/Taritsyn/BundleTransformer/wiki/Bundle-Transformer:-TypeScript)
    * [Hogan](/Taritsyn/BundleTransformer/wiki/Bundle-Transformer:-Hogan)
    * [Handlebars](/Taritsyn/BundleTransformer/wiki/Bundle-Transformer:-Handlebars)
- * Postprocessors
+ * [Postprocessors](/Taritsyn/BundleTransformer/wiki/Postprocessors)
    * Autoprefixer
  * Minifiers
    * Microsoft Ajax
