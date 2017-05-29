@@ -1,0 +1,3 @@
+[BundleTransformer.MicrosoftAjax](http://nuget.org/packages/BundleTransformer.MicrosoftAjax) contains 2 minifier-adapters: `MicrosoftAjaxCssMinifier` (for minification of CSS-code) and `MicrosoftAjaxJsMinifier` (for minification of JS-code). These adapters perform minification using the [Microsoft Ajax Minifier](http://ajaxmin.codeplex.com) version 5.14.
+
+To make `MicrosoftAjaxCssMinifier` is the default CSS-minifier and `MicrosoftAjaxJsMinifier` is the default JS-minifier, you need to make changes to the `Web.config` file. In `defaultMinifier` attribute of `\configuration\bundleTransformer\core\css` element must be set value equal to `MicrosoftAjaxCssMinifier`, and in same attribute of `\configuration\bundleTransformer\core\js` element - `MicrosoftAjaxJsMinifier`.
