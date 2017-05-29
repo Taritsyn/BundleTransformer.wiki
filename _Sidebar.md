@@ -20,5 +20,5 @@
    * [UglifyJS](/Taritsyn/BundleTransformer/wiki/Bundle-Transformer:-UglifyJS)
    * [CSSO](/Taritsyn/BundleTransformer/wiki/Bundle-Transformer:-CSSO)
    * [WebGrease](/Taritsyn/BundleTransformer/wiki/Bundle-Transformer:-WebGrease)
-   * Clean-css
+   * [Clean-css](/Taritsyn/BundleTransformer/wiki/Bundle-Transformer:-Clean-css)
  * Additional reading and resources
