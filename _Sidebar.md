@@ -17,7 +17,7 @@
    * [Closure](/Taritsyn/BundleTransformer/wiki/Bundle-Transformer:-Closure)
    * [JSMin](/Taritsyn/BundleTransformer/wiki/Bundle-Transformer:-JSMin)
    * [Packer](/Taritsyn/BundleTransformer/wiki/Bundle-Transformer:-Packer)
-   * UglifyJS
+   * [UglifyJS](/Taritsyn/BundleTransformer/wiki/Bundle-Transformer:-UglifyJS)
    * CSSO
    * WebGrease
    * Clean-css
