@@ -12,7 +12,7 @@
  * [Postprocessors](/Taritsyn/BundleTransformer/wiki/Postprocessors)
    * [Autoprefixer](/Taritsyn/BundleTransformer/wiki/Bundle-Transformer:-Autoprefixer)
  * Minifiers
-   * Microsoft Ajax
+   * [Microsoft Ajax](/Taritsyn/BundleTransformer/wiki/Bundle-Transformer:-Microsoft-Ajax)
    * YUI
    * Closure
    * JSMin
