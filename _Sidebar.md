@@ -19,6 +19,6 @@
    * [Packer](/Taritsyn/BundleTransformer/wiki/Bundle-Transformer:-Packer)
    * [UglifyJS](/Taritsyn/BundleTransformer/wiki/Bundle-Transformer:-UglifyJS)
    * [CSSO](/Taritsyn/BundleTransformer/wiki/Bundle-Transformer:-CSSO)
-   * WebGrease
+   * [WebGrease](/Taritsyn/BundleTransformer/wiki/Bundle-Transformer:-WebGrease)
    * Clean-css
  * Additional reading and resources
