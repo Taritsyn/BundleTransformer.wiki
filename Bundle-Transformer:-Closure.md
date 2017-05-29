@@ -9,7 +9,7 @@ To start using `ClosureLocalJsMinifier` need to make the following preliminary w
  3. Unzip the downloaded archive and copy the file `compiler.jar` in some directory on disk of your computer.
  4. In `Web.config` file find the `configuration/bundleTransformer/closure/local` element, then set the `javaVirtualMachinePath` attribute to a value equal to the path to executable file of the Java Virtual Machine (`java.exe`), and set the `closureCompilerApplicationPath` attribute to a value equal to the path to JAR-file of the Google Closure Compiler Application (`compiler.jar`).
 
-Often during the advanced compilation, you need to use the externs files (see [&laquo;Advanced Compilation and Externs&raquo;](http://developers.google.com/closure/compiler/docs/api-tutorial3) and [&laquo;How do I write an externs file?&raquo;](http://github.com/google/closure-compiler/wiki/FAQ#how-do-i-write-an-externs-file)). You can specify the externs files in the `Web.config` file (in the Visual Studio supported IntelliSense):
+Often during the advanced compilation, you need to use the externs files (see [“Advanced Compilation and Externs”](http://developers.google.com/closure/compiler/docs/api-tutorial3) and [“How do I write an externs file?”](http://github.com/google/closure-compiler/wiki/FAQ#how-do-i-write-an-externs-file)). You can specify the externs files in the `Web.config` file (in the Visual Studio supported IntelliSense):
 
 [![BundleTransformer.Closure options in the Web.config file](http://download-codeplex.sec.s-msft.com/Download?ProjectName=bundletransformer&amp;DownloadId=1441903)](http://taritsyn.files.wordpress.com/2015/03/bundletransformer_closure_options_in_web_config_file.png)
 
