@@ -21,4 +21,4 @@
    * [CSSO](/Taritsyn/BundleTransformer/wiki/Bundle-Transformer:-CSSO)
    * [WebGrease](/Taritsyn/BundleTransformer/wiki/Bundle-Transformer:-WebGrease)
    * [Clean-css](/Taritsyn/BundleTransformer/wiki/Bundle-Transformer:-Clean-css)
- * Additional reading and resources
+ * [Additional reading and resources](/Taritsyn/BundleTransformer/wiki/Additional-reading-and-resources)
