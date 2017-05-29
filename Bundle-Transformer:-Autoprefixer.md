@@ -1,0 +1,28 @@
+[BundleTransformer.Autoprefixer](http://nuget.org/packages/BundleTransformer.Autoprefixer/) contains one postprocessor-adapter for postprocessing of CSS-code - `AutoprefixCssPostProcessor`. `AutoprefixCssPostProcessor` is based on the [Andrey Sitnik's Autoprefixer](http://github.com/postcss/autoprefixer) version 7.1.1.
+
+As a JS-engine is used the [JavaScript Engine Switcher](http://github.com/Taritsyn/JavaScriptEngineSwitcher) library. For correct working of this module is recommended to install the following NuGet packages: [JavaScriptEngineSwitcher.Msie](http://nuget.org/packages/JavaScriptEngineSwitcher.Msie) (only in the `ChakraEdgeJsRt` mode), [JavaScriptEngineSwitcher.V8](http://nuget.org/packages/JavaScriptEngineSwitcher.V8) or [JavaScriptEngineSwitcher.ChakraCore](http://nuget.org/packages/JavaScriptEngineSwitcher.ChakraCore/). After package is installed and [JS-engine is registered](http://github.com/Taritsyn/JavaScriptEngineSwitcher/wiki/Registration-of-JS-engines), need set a name of JavaScript engine (for example, `MsieJsEngine`) to the `name` attribute of `/configuration/bundleTransformer/autoprefixer/jsEngine` configuration element.
+
+To make `AutoprefixCssPostProcessor` is one of the default CSS-postprocessors, you need to make changes to the `Web.config` file. In the `defaultPostProcessors` attribute of `\configuration\bundleTransformer\core\css` element must be add `AutoprefixCssPostProcessor` to end of comma-separated list (for example, `defaultPostProcessors="UrlRewritingCssPostProcessor,AutoprefixCssPostProcessor"`).
+
+Additionally, you can specify the browser conditional expressions in the `Web.config` file (in the Visual Studio supported IntelliSense):
+
+![BundleTransformer.Autoprefixer options in the Web.config file](http://download-codeplex.sec.s-msft.com/Download?ProjectName=bundletransformer&amp;DownloadId=1422774)
+
+To clean CSS from any vendor prefixes, you just need to add the one conditional expression is equal to `none`:
+
+```xml
+<configuration>
+	…
+	<bundleTransformer xmlns="http://tempuri.org/BundleTransformer.Configuration.xsd">
+		…
+		<autoprefixer>
+			<browsers>
+				<add conditionalExpression="none" />
+			</browsers>
+			…
+		</autoprefixer>
+		…
+	</bundleTransformer>
+	…
+</configuration>
+```
