@@ -20,7 +20,7 @@
    * [JSMin](/Taritsyn/BundleTransformer/wiki/Bundle-Transformer:-JSMin)
    * [Packer](/Taritsyn/BundleTransformer/wiki/Bundle-Transformer:-Packer)
    * [UglifyJS](/Taritsyn/BundleTransformer/wiki/Bundle-Transformer:-UglifyJS)
-   * CSSO
+   * [CSSO](/Taritsyn/BundleTransformer/wiki/Bundle-Transformer:-CSSO)
    * WebGrease
    * Clean-css
  * Additional reading and resources
