@@ -6,7 +6,7 @@ To make `AutoprefixCssPostProcessor` is one of the default CSS-postprocessors, y
 
 Additionally, you can specify the browser conditional expressions in the `Web.config` file (in the Visual Studio supported IntelliSense):
 
-![BundleTransformer.Autoprefixer options in the Web.config file](http://download-codeplex.sec.s-msft.com/Download?ProjectName=bundletransformer&amp;DownloadId=1422774)
+![BundleTransformer.Autoprefixer options in the Web.config file](https://raw.githubusercontent.com/Taritsyn/BundleTransformer/master/images/wiki/bundletransformer_autoprefixer_options_in_web_config_file.png)
 
 To clean CSS from any vendor prefixes, you just need to add the one conditional expression is equal to `none`:
 
