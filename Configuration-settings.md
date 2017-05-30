@@ -356,4 +356,4 @@ Since version 1.2.1 Beta from the `Web.config` file has been removed settings of
 
 If you install the [BundleTransformer.ConfigurationIntelliSense](http://nuget.org/packages/BundleTransformer.ConfigurationIntelliSense/) package, then while editing a `Web.config` file will be supported IntelliSense for the `bundleTransformer` configuration section (implemented by using XML Schema, which is located in the `BundleTransformer.Configuration.xsd` file:
 
-[![IntelliSense support when editing the  bundleTransformer configuration section in the Web.config file](http://download-codeplex.sec.s-msft.com/Download?ProjectName=bundletransformer&amp;DownloadId=1422756)](http://taritsyn.files.wordpress.com/2012/06/bundle_transformer_configuration_section_intellisense.png)
+![IntelliSense support when editing the bundleTransformer configuration section in the Web.config file](https://raw.githubusercontent.com/Taritsyn/BundleTransformer/master/images/wiki/bundletransformer_configuration_section_intellisense.png)
