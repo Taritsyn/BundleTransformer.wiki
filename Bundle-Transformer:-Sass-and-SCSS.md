@@ -5,7 +5,7 @@ This package does not contain the native implementations of LibSass for Windows.
  * [LibSassHost.Native.win-x86](http://nuget.org/packages/LibSassHost.Native.win-x86/)
  * [LibSassHost.Native.win-x64](http://nuget.org/packages/LibSassHost.Native.win-x64/)
 
-For correct working of the LibSass Host requires `msvcp140.dll` assembly from the [Visual C++ Redistributable for Visual Studio 2015](http://www.microsoft.com/en-us/download/details.aspx?id=48145).
+For correct working of the LibSass Host requires `msvcp140.dll` assembly from the [Visual C++ Redistributable for Visual Studio 2015](https://www.microsoft.com/en-us/download/details.aspx?id=52685).
 
 To use a debugging HTTP-handlers in the IIS Classic mode, you need add to the `/configuration/system.web/httpHandlers` element of the `Web.config` file a following code:
 
