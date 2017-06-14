@@ -1,4 +1,4 @@
-Default settings of the Bundle Transformer with all installed modules equivalent to the following `Web.config` file:
+Default settings of the Bundle Transformer with all installed modules is equivalent to the following `Web.config` file:
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
