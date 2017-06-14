@@ -226,7 +226,7 @@ namespace BundleTransformer.Example.Mvc
 
 Example of `_Layout.cshtml`:
 
-```aspnet
+```asp
 <!DOCTYPE html>
 <html lang="en">
 	<head>
