@@ -1,10 +1,10 @@
-Since version 1.2.1 Beta from the `Web.config` file has been removed settings of Bundle Transformer, which were default settings. Current settings of Bundle Transformer equivalent to following version of the `Web.config` file:
+Default settings of the Bundle Transformer with all installed modules equivalent to the following `Web.config` file:
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <configuration>
 	<configSections>
-		<!-- Declaration of Bundle Transformer configuration section group -->
+		<!-- Declaration of the Bundle Transformer configuration section group -->
 		<sectionGroup name="bundleTransformer">
 			<section name="core"
 				type="BundleTransformer.Core.Configuration.CoreSettings, BundleTransformer.Core" />
@@ -39,7 +39,7 @@ Since version 1.2.1 Beta from the `Web.config` file has been removed settings of
 			<section name="clean"
 				type="BundleTransformer.CleanCss.Configuration.CleanSettings, BundleTransformer.CleanCss" />
 		</sectionGroup>
-		<!-- /Declaration of Bundle Transformer configuration section group -->
+		<!-- /Declaration of the Bundle Transformer configuration section group -->
 	</configSections>
 	…
 	<!-- Bundle Transformer configuration settings -->
@@ -315,7 +315,7 @@ Since version 1.2.1 Beta from the `Web.config` file has been removed settings of
 		…
 		<handlers>
 			…
-			<!-- Declaration of Bundle Transformer HTTP-handlers -->
+			<!-- Declaration of the Bundle Transformer HTTP handlers -->
 			<add name="LessAssetHandler" path="*.less" verb="GET"
 				type="BundleTransformer.Less.HttpHandlers.LessAssetHandler, BundleTransformer.Less"
 				resourceType="File" preCondition="" />
@@ -346,7 +346,7 @@ Since version 1.2.1 Beta from the `Web.config` file has been removed settings of
 			<add name="HbsAssetHandler" path="*.hbs" verb="GET"
 				type="BundleTransformer.Handlebars.HttpHandlers.HandlebarsAssetHandler, BundleTransformer.Handlebars"
 				resourceType="File" preCondition="" />
-			<!-- /Declaration of Bundle Transformer HTTP-handlers -->
+			<!-- /Declaration of the Bundle Transformer HTTP handlers -->
 			…
 		</handlers>
 		…
@@ -354,6 +354,6 @@ Since version 1.2.1 Beta from the `Web.config` file has been removed settings of
 </configuration>
 ```
 
-If you install the [BundleTransformer.ConfigurationIntelliSense](http://nuget.org/packages/BundleTransformer.ConfigurationIntelliSense/) package, then while editing a `Web.config` file will be supported IntelliSense for the `bundleTransformer` configuration section (implemented by using XML Schema, which is located in the `BundleTransformer.Configuration.xsd` file:
+If you install the [BundleTransformer.ConfigurationIntelliSense](http://nuget.org/packages/BundleTransformer.ConfigurationIntelliSense/) package, then during editing of the `Web.config` file will be supported IntelliSense for the `bundleTransformer` configuration section (implemented by using XML Schema, which is located in the `BundleTransformer.Configuration.xsd` file):
 
 ![IntelliSense support when editing the bundleTransformer configuration section in the Web.config file](https://raw.githubusercontent.com/Taritsyn/BundleTransformer/master/images/wiki/bundletransformer_configuration_section_intellisense.png)
