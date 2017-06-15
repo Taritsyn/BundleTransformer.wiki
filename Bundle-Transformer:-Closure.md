@@ -1,6 +1,6 @@
 [BundleTransformer.Closure](http://nuget.org/packages/BundleTransformer.Closure) contains two minifier-adapters for minification of JS code: `ClosureRemoteJsMinifier` and `ClosureLocalJsMinifier`. `ClosureRemoteJsMinifier` is based on the [Google Closure Compiler Service API](https://developers.google.com/closure/compiler/docs/gettingstarted_api) and requires a permanent connection to Internet. `ClosureLocalJsMinifier` is based on the [Google Closure Compiler Application](https://developers.google.com/closure/compiler/docs/gettingstarted_app) and for their work requires latest version of `compiler.jar` file.
 
-To make `ClosureRemoteJsMinifier` or `ClosureLocalJsMinifier` is the default JS minifier, you need to make changes to the `Web.config` file. In the `defaultMinifier` attribute of the `\configuration\bundleTransformer\core\js` element must be set value equal to `ClosureRemoteJsMinifier` or `ClosureLocalJsMinifier`.
+To make `ClosureRemoteJsMinifier` or `ClosureLocalJsMinifier` is the default JS minifier, you need to make changes to the `Web.config` file. In the `defaultMinifier` attribute of the `/configuration/bundleTransformer/core/js` element must be set value equal to `ClosureRemoteJsMinifier` or `ClosureLocalJsMinifier`.
 
 To start using `ClosureLocalJsMinifier` need to make the following preliminary work:
 
