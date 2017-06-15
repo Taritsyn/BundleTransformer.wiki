@@ -2,7 +2,7 @@ As is known, in debug mode the `Styles.Render` and `Scripts.Render` helper-metho
 
 When using the `CustomBundleResolver` class capabilities of the debugging HTTP handlers is significantly expanded: item transformations, translator and postprocessors (`UseInDebugMode` property of postprocessor must be equals to `true`) from corresponding bundle will apply to requested asset.
 
-In addition, in the BundleTransformer.Core included 2 debugging HTTP handlers: `CssAssetHandler` and `JsAssetHandler`, which applying the transformations from bundle (item transformations and postprocessors) to requested CSS and JS assets. If CSS or JS asset is not included in the bundle, then `CssAssetHandler` or `JsAssetHandler` pass the request to the `System.Web.StaticFileHandler`. Unlike other HTTP handlers, these HTTP handlers have to be registered in the `Web.config` file manually. To use these debugging HTTP handlers in the IIS Integrated mode, you need add to the `/configuration/system.webServer/handlers` element the following code:
+In addition, in the BundleTransformer.Core included two debugging HTTP handlers: `CssAssetHandler` and `JsAssetHandler`, which applying the transformations from bundle (item transformations and postprocessors) to requested CSS and JS assets. If CSS or JS asset is not included in the bundle, then `CssAssetHandler` or `JsAssetHandler` pass the request to the `System.Web.StaticFileHandler`. Unlike other HTTP handlers, these HTTP handlers have to be registered in the `Web.config` file manually. To use these debugging HTTP handlers in the IIS Integrated mode, you need add to the `/configuration/system.webServer/handlers` element the following code:
 
 ```xml
 <add name="CssAssetHandler"
