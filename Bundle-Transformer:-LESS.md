@@ -1,4 +1,4 @@
-[BundleTransformer.Less](http://nuget.org/packages/BundleTransformer.Less) contains one translator-adapter - `LessTranslator` (supports the [LESS](http://lesscss.org) version 2.7.2). This adapter makes translation of LESS code to CSS code. Also contains `LessAssetHandler` debugging HTTP handler, which is responsible for text output of translated LESS asset.
+[BundleTransformer.Less](http://nuget.org/packages/BundleTransformer.Less) contains one translator-adapter - `LessTranslator` (supports the [LESS](http://lesscss.org) version 2.7.2). This adapter makes translation of LESS code to CSS code. Also contains the `LessAssetHandler` debugging HTTP handler, which is responsible for text output of translated LESS asset.
 
 BundleTransformer.Less does not support loading of plugins.
 
