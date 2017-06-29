@@ -159,7 +159,8 @@ Default settings of the Bundle Transformer with all installed modules is equival
 			newLine="CrLf" noEmit="false" noEmitHelpers="false"
 			noEmitOnError="false" noErrorTruncation="false" noFallthroughCasesInSwitch="false"
 			noImplicitAny="false" noImplicitReturns="false" noImplicitThis="false"
-			noLib="false" noResolve="false" noUnusedLocals="false" noUnusedParameters="false"
+			noLib="false" noResolve="false" noStrictGenericChecks="false"
+			noUnusedLocals="false" noUnusedParameters="false"
 			preserveConstEnums="false" removeComments="false"
 			skipDefaultLibCheck="false" skipLibCheck="false"
 			strictNullChecks="false" stripInternal="false"
@@ -247,26 +248,30 @@ Default settings of the Bundle Transformer with all installed modules is equival
 			<jsEngine name="" />
 		</packer>
 		<uglify>
-			<js screwIe8="true" keepFunctionNames="false" severity="0">
-				<parsing strict="false" bareReturns="false" />
-				<compression compress="true" sequences="true" propertiesDotNotation="true"
-					deadCode="true" dropDebugger="true" unsafe="false"
-					conditionals="true" comparisons="true" evaluate="true"
-					booleans="true" loops="true" unused="true"
-					hoistFunctions="true" keepFunctionArgs="true" hoistVars="false"
-					ifReturn="true" joinVars="true" collapseVars="false" cascade="true"
-					globalDefinitions="" pureGetters="false" pureFunctions=""
-					negateIife="true" dropConsole="false"
-					angular="false" passes="1" />
-				<mangling mangle="true" except="" eval="false"
+			<js keepFunctionNames="false" screwIe8="true" severity="0">
+				<parsing bareReturns="false" strict="false" />
+				<compression angular="false" booleans="true"
+					cascade="true" collapseVars="true"
+					comparisons="true" compress="true" conditionals="true"
+					deadCode="true" dropConsole="false" dropDebugger="true"
+					evaluate="true" globalDefinitions=""
+					hoistFunctions="true" hoistVars="false"
+					ifReturn="true" joinVars="true"
+					keepFunctionArgs="true" keepInfinity="false"
+					loops="true" negateIife="true"
+					passes="1" propertiesDotNotation="true"
+					pureGetters="false" pureFunctions="" reduceVars="true"
+					sequences="true" topLevel="false" topRetain=""
+					unsafe="false" unsafeMath="false" unsafeProto="false"
+					unsafeRegExp="false" unused="true" />
+				<mangling eval="false" except="" mangle="true"
 					topLevel="false" />
-				<codeGeneration beautify="false" indentLevel="4" indentStart="0"
-					quoteKeys="false" spaceColon="true" asciiOnly="false"
-					inlineScript="false" width="80" maxLineLength="32000"
-					bracketize="false" semicolons="true"
-					comments="some" preserveLine="false"
-					unescapeRegexps="false" quoteStyle="Auto"
-					keepQuotedProperties="false" wrapIife="false" />
+				<codeGeneration asciiOnly="false" beautify="false" bracketize="false"
+					comments="some" indentLevel="4" indentStart="0" inlineScript="true"
+					keepQuotedProperties="false" maxLineLength="32000"
+					preserveLine="false" quoteKeys="false" quoteStyle="Auto"
+					semicolons="true" spaceColon="true" unescapeRegexps="false"
+					width="80" wrapIife="false" />
 			</js>
 			<jsEngine name="" />
 		</uglify>
