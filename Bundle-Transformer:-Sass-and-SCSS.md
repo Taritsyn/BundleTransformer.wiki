@@ -5,7 +5,7 @@ This package does not contain the native implementations of LibSass for Windows.
  * [LibSassHost.Native.win-x86](http://nuget.org/packages/LibSassHost.Native.win-x86/)
  * [LibSassHost.Native.win-x64](http://nuget.org/packages/LibSassHost.Native.win-x64/)
 
-For correct working of the LibSass Host under Windows requires `msvcp140.dll` assembly from the [Visual C++ Redistributable for Visual Studio 2015](https://www.microsoft.com/en-us/download/details.aspx?id=52685).
+For correct working of the LibSass Host under Windows requires `msvcp140.dll` assembly from the [Visual C++ Redistributable for Visual Studio 2015](https://www.microsoft.com/en-us/download/details.aspx?id=53840).
 
 In case, if you are running the BundleTransformer.SassAndScss on [Mono](http://www.mono-project.com/) for Unix-like operating systems, then you should read the [“Installation > Mono support”](https://github.com/Taritsyn/LibSassHost#mono-support) section of LibSass Host's documentation.
 
