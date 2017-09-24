@@ -276,7 +276,8 @@ Default settings of the Bundle Transformer with all installed modules is equival
 			<jsEngine name="" />
 		</uglify>
 		<csso>
-			<css disableRestructuring="false" comments="Exclamation" />
+			<css disableRestructuring="false" forceMediaMerge="false"
+				comments="Exclamation" />
 			<jsEngine name="" />
 		</csso>
 		<webGrease>
