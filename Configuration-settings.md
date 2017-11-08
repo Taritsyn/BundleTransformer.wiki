@@ -163,7 +163,7 @@ Default settings of the Bundle Transformer with all installed modules is equival
 			noUnusedLocals="false" noUnusedParameters="false"
 			preserveConstEnums="false" removeComments="false"
 			skipDefaultLibCheck="false" skipLibCheck="false"
-			strictNullChecks="false" stripInternal="false"
+			strictNullChecks="false" strictFunctionTypes="false" stripInternal="false"
 			suppressExcessPropertyErrors="false" suppressImplicitAnyIndexErrors="false"
 			suppressTypeCheckingErrors="false"
 			target="EcmaScript3" transpileOnly="false">
