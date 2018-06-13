@@ -155,7 +155,7 @@ Default settings of the Bundle Transformer with all installed modules is equival
 		</coffeeScript>
 		<typeScript allowUnreachableCode="false" allowUnusedLabels="false"
 			alwaysStrict="false" downlevelIteration="false"
-			forceConsistentCasingInFileNames="false"
+			forceConsistentCasingInFileNames="false" keyofStringsOnly="false"
 			newLine="CrLf" noEmit="false" noEmitHelpers="false"
 			noEmitOnError="false" noErrorTruncation="false" noFallthroughCasesInSwitch="false"
 			noImplicitAny="false" noImplicitReturns="false" noImplicitThis="false"
