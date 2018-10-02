@@ -26,6 +26,8 @@ Default settings of the Bundle Transformer with all installed modules is equival
 				type="BundleTransformer.MicrosoftAjax.Configuration.MicrosoftAjaxSettings, BundleTransformer.MicrosoftAjax" />
 			<section name="yui"
 				type="BundleTransformer.Yui.Configuration.YuiSettings, BundleTransformer.Yui" />
+			<section name="nuglify"
+				type="BundleTransformer.NUglify.Configuration.NUglifySettings, BundleTransformer.NUglify" />
 			<section name="closure"
 				type="BundleTransformer.Closure.Configuration.ClosureSettings, BundleTransformer.Closure" />
 			<section name="uglify"
@@ -75,6 +77,8 @@ Default settings of the Bundle Transformer with all installed modules is equival
 						type="BundleTransformer.MicrosoftAjax.Minifiers.MicrosoftAjaxCssMinifier, BundleTransformer.MicrosoftAjax" />
 					<add name="YuiCssMinifier"
 						type="BundleTransformer.Yui.Minifiers.YuiCssMinifier, BundleTransformer.Yui" />
+					<add name="NUglifyCssMinifier"
+						type="BundleTransformer.NUglify.Minifiers.NUglifyCssMinifier, BundleTransformer.NUglify" />
 					<add name="KryzhanovskyCssMinifier"
 						type="BundleTransformer.Csso.Minifiers.KryzhanovskyCssMinifier, BundleTransformer.Csso" />
 					<add name="WgCssMinifier"
@@ -116,6 +120,8 @@ Default settings of the Bundle Transformer with all installed modules is equival
 						type="BundleTransformer.MicrosoftAjax.Minifiers.MicrosoftAjaxJsMinifier, BundleTransformer.MicrosoftAjax" />
 					<add name="YuiJsMinifier"
 						type="BundleTransformer.Yui.Minifiers.YuiJsMinifier, BundleTransformer.Yui" />
+					<add name="NUglifyJsMinifier"
+						type="BundleTransformer.NUglify.Minifiers.NUglifyJsMinifier, BundleTransformer.NUglify" />
 					<add name="ClosureRemoteJsMinifier"
 						type="BundleTransformer.Closure.Minifiers.ClosureRemoteJsMinifier, BundleTransformer.Closure" />
 					<add name="ClosureLocalJsMinifier"
@@ -210,7 +216,7 @@ Default settings of the Bundle Transformer with all installed modules is equival
 				preserveImportantComments="true" quoteObjectLiteralProperties="false"
 				removeFunctionExpressionNames="true" removeUnneededCode="true"
 				renamePairs="" reorderScopeDeclarations="true"
-				strictMode="false" stripDebugStatements="true"
+				scriptVersion="None" strictMode="false" stripDebugStatements="true"
 				severity="0"/>
 		</microsoftAjax>
 		<yui>
@@ -221,6 +227,33 @@ Default settings of the Bundle Transformer with all installed modules is equival
 				ignoreEval="false" severity="0" lineBreakPosition="-1"
 				encoding="UTF8" threadCulture="en-us" />
 		</yui>
+		<nuglify>
+			<css allowEmbeddedAspNetBlocks="false" blocksStartOnSameLine="NewLine"
+				ignoreAllErrors="false" ignoreErrorList="" indentSize="4"
+				lineBreakThreshold="2147482647" outputMode="SingleLine"
+				preprocessorDefineList="" termSemicolons="false"
+				colorNames="Hex" commentMode="Important"
+				fixIE8Fonts="true" minifyExpressions="true"
+				removeEmptyBlocks="true" severity="0" />
+			<js allowEmbeddedAspNetBlocks="false" blocksStartOnSameLine="NewLine"
+				ignoreAllErrors="false" ignoreErrorList="" indentSize="4"
+				lineBreakThreshold="2147482647" outputMode="SingleLine"
+				preprocessorDefineList="" termSemicolons="false"
+				alwaysEscapeNonAscii="false" amdSupport="false"
+				collapseToLiteral="true" constStatementsMozilla="false"
+				debugLookupList="Debug,$Debug,WAssert,Msn.Debug,Web.Debug"
+				errorIfNotInlineSafe="false" evalLiteralExpressions="true"
+				evalTreatment="Ignore" ignoreConditionalCompilation="false"
+				ignorePreprocessorDefines="false" inlineSafeStrings="true"
+				knownGlobalNamesList="" localRenaming="CrunchAll"
+				macSafariQuirks="true" manualRenamesProperties="true"
+				noAutoRenameList="$super" preserveFunctionNames="false"
+				preserveImportantComments="true" quoteObjectLiteralProperties="false"
+				removeFunctionExpressionNames="true" removeUnneededCode="true"
+				renamePairs="" reorderScopeDeclarations="true"
+				scriptVersion="None" strictMode="false" stripDebugStatements="true"
+				severity="0"/>
+		</nuglify>
 		<closure>
 			<js>
 				<remote charset=""
