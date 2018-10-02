@@ -16,6 +16,7 @@
  * Minifiers
    * [Microsoft Ajax](/Taritsyn/BundleTransformer/wiki/Bundle-Transformer:-Microsoft-Ajax)
    * [YUI](/Taritsyn/BundleTransformer/wiki/Bundle-Transformer:-YUI)
+   * [NUglify](/Taritsyn/BundleTransformer/wiki/Bundle-Transformer:-NUglify)
    * [Closure](/Taritsyn/BundleTransformer/wiki/Bundle-Transformer:-Closure)
    * [JSMin](/Taritsyn/BundleTransformer/wiki/Bundle-Transformer:-JSMin)
    * [Packer](/Taritsyn/BundleTransformer/wiki/Bundle-Transformer:-Packer)
