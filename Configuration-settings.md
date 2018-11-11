@@ -148,7 +148,7 @@ Default settings of the Bundle Transformer with all installed modules is equival
 				disableClientCache="false" />
 		</core>
 		<less useNativeMinification="false" ieCompat="true"
-			strictMath="false" strictUnits="false"
+			math="Always" strictUnits="false"
 			dumpLineNumbers="None" javascriptEnabled="true"
 			globalVariables="" modifyVariables=""
 			severity="0">
