@@ -185,12 +185,13 @@ Default settings of the Bundle Transformer with all installed modules is equival
 			<jsEngine name="" />
 		</handlebars>
 		<autoprefixer cascade="true" add="true" remove="true"
-			supports="true" flexbox="true" grid="None"
+			supports="true" flexbox="All" grid="None"
 			ignoreUnknownVersions="false" stats="">
 			<browsers>
-				<add conditionalExpression="> 1%" />
+				<add conditionalExpression="> 0.5%" />
 				<add conditionalExpression="last 2 versions" />
 				<add conditionalExpression="Firefox ESR" />
+				<add conditionalExpression="not dead" />
 			</browsers>
 			<jsEngine name="" />
 		</autoprefixer>
