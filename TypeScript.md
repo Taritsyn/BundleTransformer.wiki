@@ -1,4 +1,4 @@
-[BundleTransformer.TypeScript](http://nuget.org/packages/BundleTransformer.TypeScript) contains one translator-adapter - `TypeScriptTranslator` (supports the [TypeScript](http://www.typescriptlang.org/) version 3.6.3). This adapter makes translation of TypeScript code to JS code. Also contains the `TypeScriptAssetHandler` debugging HTTP handler, which is responsible for text output of translated TypeScript asset.
+[BundleTransformer.TypeScript](http://nuget.org/packages/BundleTransformer.TypeScript) contains one translator-adapter - `TypeScriptTranslator` (supports the [TypeScript](http://www.typescriptlang.org/) version 3.6.4). This adapter makes translation of TypeScript code to JS code. Also contains the `TypeScriptAssetHandler` debugging HTTP handler, which is responsible for text output of translated TypeScript asset.
 
 BundleTransformer.TypeScript does not support external modules (CommonJS, AMD, SystemJS, UMD and ES6 modules).
 
