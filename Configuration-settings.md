@@ -173,7 +173,8 @@ Default settings of the Bundle Transformer with all installed modules is equival
 			strictPropertyInitialization="false" stripInternal="false"
 			suppressExcessPropertyErrors="false" suppressImplicitAnyIndexErrors="false"
 			suppressTypeCheckingErrors="false"
-			target="EcmaScript3" transpileOnly="false">
+			target="EcmaScript3" transpileOnly="false"
+			useDefineForClassFields="false">
 			<jsEngine name="" />
 		</typeScript>
 		<hogan useNativeMinification="false"

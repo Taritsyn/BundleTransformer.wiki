@@ -1,4 +1,4 @@
-[BundleTransformer.Handlebars](http://nuget.org/packages/BundleTransformer.Handlebars) contains one translator-adapter - `HandlebarsTranslator` (supports the [Handlebars](http://handlebarsjs.com) version 4.4.5). This adapter makes translation of Handlebars templates to JS code. Also contains the `HandlebarsAssetHandler` debugging HTTP handler, which is responsible for text output of translated Handlebars asset.
+[BundleTransformer.Handlebars](http://nuget.org/packages/BundleTransformer.Handlebars) contains one translator-adapter - `HandlebarsTranslator` (supports the [Handlebars](http://handlebarsjs.com) version 4.5.3). This adapter makes translation of Handlebars templates to JS code. Also contains the `HandlebarsAssetHandler` debugging HTTP handler, which is responsible for text output of translated Handlebars asset.
 
 Files whose names start with an underscore are compiled as the globally defined partials (first underscore are removed from the template name).
 
