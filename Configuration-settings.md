@@ -235,7 +235,7 @@ Default settings of the Bundle Transformer with all installed modules is equival
 				ignoreAllErrors="false" ignoreErrorList="" indentSize="4"
 				lineBreakThreshold="2147482647" outputMode="SingleLine"
 				preprocessorDefineList="" termSemicolons="false"
-				colorNames="Hex" commentMode="Important"
+				colorNames="Hex" commentMode="Important" decodeEscapes="true"
 				fixIE8Fonts="true" minifyExpressions="true"
 				removeEmptyBlocks="true" severity="0" />
 			<js allowEmbeddedAspNetBlocks="false" blocksStartOnSameLine="NewLine"
