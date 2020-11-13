@@ -232,14 +232,16 @@ Default settings of the Bundle Transformer with all installed modules is equival
 		</yui>
 		<nuglify>
 			<css allowEmbeddedAspNetBlocks="false" blocksStartOnSameLine="NewLine"
-				ignoreAllErrors="false" ignoreErrorList="" indentSize="4"
+				ignoreAllErrors="false" ignoreErrorList=""
+				indentSize="4" indentType="Space"
 				lineBreakThreshold="2147482647" outputMode="SingleLine"
 				preprocessorDefineList="" termSemicolons="false"
 				colorNames="Hex" commentMode="Important" decodeEscapes="true"
 				fixIE8Fonts="true" minifyExpressions="true"
 				removeEmptyBlocks="true" severity="0" />
 			<js allowEmbeddedAspNetBlocks="false" blocksStartOnSameLine="NewLine"
-				ignoreAllErrors="false" ignoreErrorList="" indentSize="4"
+				ignoreAllErrors="false" ignoreErrorList=""
+				indentSize="4" indentType="Space"
 				lineBreakThreshold="2147482647" outputMode="SingleLine"
 				preprocessorDefineList="" termSemicolons="false"
 				alwaysEscapeNonAscii="false" amdSupport="false"
