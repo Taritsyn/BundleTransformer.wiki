@@ -166,7 +166,7 @@ Default settings of the Bundle Transformer with all installed modules is equival
 			noEmitOnError="false" noErrorTruncation="false" noFallthroughCasesInSwitch="false"
 			noImplicitAny="false" noImplicitReturns="false" noImplicitThis="false"
 			noLib="false" noResolve="false" noStrictGenericChecks="false"
-			noUnusedLocals="false" noUnusedParameters="false"
+			noUncheckedIndexedAccess="false" noUnusedLocals="false" noUnusedParameters="false"
 			preserveConstEnums="false" removeComments="false"
 			skipDefaultLibCheck="false" skipLibCheck="false"
 			strictBindCallApply="false" strictNullChecks="false" strictFunctionTypes="false"
