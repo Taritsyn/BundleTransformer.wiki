@@ -160,7 +160,7 @@ Default settings of the Bundle Transformer with all installed modules is equival
 			<jsEngine name="" />
 		</coffeeScript>
 		<typeScript allowUnreachableCode="false" allowUnusedLabels="false"
-			alwaysStrict="false" downlevelIteration="false"
+			alwaysStrict="false" downlevelIteration="false" exactOptionalPropertyTypes="false"
 			forceConsistentCasingInFileNames="false" keyofStringsOnly="false"
 			newLine="CrLf" noEmit="false" noEmitHelpers="false"
 			noEmitOnError="false" noErrorTruncation="false" noFallthroughCasesInSwitch="false"
@@ -175,7 +175,7 @@ Default settings of the Bundle Transformer with all installed modules is equival
 			suppressExcessPropertyErrors="false" suppressImplicitAnyIndexErrors="false"
 			suppressTypeCheckingErrors="false"
 			target="EcmaScript3" transpileOnly="false"
-			useDefineForClassFields="false">
+			useDefineForClassFields="false" useUnknownInCatchVariables="false">
 			<jsEngine name="" />
 		</typeScript>
 		<hogan useNativeMinification="false"
@@ -265,7 +265,7 @@ Default settings of the Bundle Transformer with all installed modules is equival
 				<remote charset=""
 					closureCompilerServiceApiUrl="http://closure-compiler.appspot.com/compile"
 					compilationLevel="Simple" excludeDefaultExterns="false"
-					language="EcmaScript3" prettyPrint="false"
+					language="EcmaScript3" languageOutput="None" prettyPrint="false"
 					useTypesForOptimization="false"
 					severity="0" />
 				<local acceptConstKeyword="false" allowEs6Output="false" angularPass="false"
