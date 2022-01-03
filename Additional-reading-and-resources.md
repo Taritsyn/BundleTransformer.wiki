@@ -1,7 +1,7 @@
 ## Microsoft ASP.NET Web Optimization Framework
 
  * [“.NET Bundling &amp; Minification &ndash; 10 Key Notes”](http://blog.travisgosselin.com/net-bundling-minification-top-10-keys/) by Travis J. Gosselin
- * [“Extending the ASP.NET Optimization Framework”](http://remy.supertext.ch/2013/02/extending-the-asp-net-optimization-framework/) by Andrew Jameson
+ * [“Extending the ASP.NET Optimization Framework”](https://remy.supertext.ch/2013/02/extending-the-asp-net-optimization-framework/) by Andrew Jameson
  * [“Sorting a ScriptBundle based on /// &lt;reference /&gt; tags”](https://shaneandersonxp.wordpress.com/2013/02/) by Shane S. Anderson
  * [“Bundling with SourceURL for Dynamically Loaded Scripts”](http://blog.travisgosselin.com/bundling-sourceurl-dynamically-loaded-scripts/) by Travis J. Gosselin
  * [“Bundling Resource Files to JavaScript”](http://blog.travisgosselin.com/bundling-resource-files-to-javascript/) by Travis J. Gosselin
@@ -16,16 +16,15 @@
 
 ## ASP.NET Core MVC Web Optimization Tag Helpers
 
- * [“Web Optimization – Development and Production in ASP.NET Core MVC”](http://www.davepaquette.com/archive/2015/05/05/web-optimization-development-and-production-in-asp-net-mvc6.aspx) by Dave Paquette
- * [“Link and Script Tag Helpers in ASP.NET Core MVC”](http://www.davepaquette.com/archive/2015/05/06/link-and-script-tag-helpers-in-mvc6.aspx) by Dave Paquette
+ * [“Web Optimization – Development and Production in ASP.NET Core MVC”](https://www.davepaquette.com/archive/2015/05/05/web-optimization-development-and-production-in-asp-net-mvc6.aspx) by Dave Paquette
+ * [“Link and Script Tag Helpers in ASP.NET Core MVC”](https://www.davepaquette.com/archive/2015/05/06/link-and-script-tag-helpers-in-mvc6.aspx) by Dave Paquette
 
 ## Grunt/Gulp
 
- * [“Introducing Gulp, Grunt, Bower, and npm support for Visual Studio”](http://www.hanselman.com/blog/IntroducingGulpGruntBowerAndNpmSupportForVisualStudio.aspx) by Scott Hanselman
- * [“Grunt and Gulp Intellisense in Visual Studio 2013”](http://madskristensen.net/post/grunt-and-gulp-intellisense-in-visual-studio-2013) by Mads Kristensen
- * [“Modern Web Tooling in Visual Studio 2015”](https://channel9.msdn.com/Events/Visual-Studio/Connect-event-2014/813) by Mads Kristensen
- * [“Grunt and Gulp: Task Runners”](http://projectsaas-document.readthedocs.io/zh_CN/latest/client-side/grunt-gulp.html) by Noel Rice
- * [“Where Did My ASP.NET Bundles Go in ASP.NET 5?”](http://www.jeffreyfritz.com/2015/05/where-did-my-asp-net-bundles-go-in-asp-net-5/) by Jeffrey Fritz
+ * [“Introducing Gulp, Grunt, Bower, and npm support for Visual Studio”](https://www.hanselman.com/blog/introducing-gulp-grunt-bower-and-npm-support-for-visual-studio) by Scott Hanselman
+ * [“Grunt and Gulp Intellisense in Visual Studio 2013”](https://www.madskristensen.net/blog/grunt-and-gulp-intellisense-in-visual-studio-2013) by Mads Kristensen
+ * [“Grunt and Gulp: Task Runners”](https://projectsaas-document.readthedocs.io/zh_CN/latest/client-side/grunt-gulp.html) by Noel Rice
+ * [“Where Did My ASP.NET Bundles Go in ASP.NET 5?”](https://jeffreyfritz.com/2015/05/where-did-my-asp-net-bundles-go-in-asp-net-5/) by Jeffrey Fritz
 
 ### Grunt
 
@@ -35,9 +34,9 @@
 ### Gulp
 
  * [“An introduction to Gulp”](https://www.codeproject.com/Articles/865943/An-introduction-to-Gulp) by Florian Rappl
- * [“How to use Gulp in Visual Studio”](http://www.davepaquette.com/archive/2014/10/08/how-to-use-gulp-in-visual-studio.aspx) by Dave Paquette
- * [“Using Bower with Visual Studio 2013”](http://www.davepaquette.com/archive/2014/12/27/using-bower-with-visual-studio-2013.aspx) by Dave Paquette
- * [“Ensuring Intellisense for Bower Packages in Visual Studio 2013”](http://www.davepaquette.com/archive/2015/02/09/ensuring-intellisense-for-bower-packages-in-visual-studio-2013.aspx) by Dave Paquette
- * [“Waiting for gulp tasks to finish in Visual Studio”](http://www.davepaquette.com/archive/2015/02/23/waiting-for-gulp-tasks-to-finish-in-visual-studio.aspx) by Dave Paquette
- * [“Integrating Gulp and Bower with Visual Studio Online Hosted Builds”](http://www.davepaquette.com/archive/2015/04/08/integrating-gulp-and-bower-with-visual-studio-online-hosted-builds.aspx) by Dave Paquette
- * [“Stop writing vendor prefixes”](http://www.davepaquette.com/archive/2015/04/20/stop-writing-vendor-prefixes.aspx) by Dave Paquette
+ * [“How to use Gulp in Visual Studio”](https://www.davepaquette.com/archive/2014/10/08/how-to-use-gulp-in-visual-studio.aspx) by Dave Paquette
+ * [“Using Bower with Visual Studio 2013”](https://www.davepaquette.com/archive/2014/12/27/using-bower-with-visual-studio-2013.aspx) by Dave Paquette
+ * [“Ensuring Intellisense for Bower Packages in Visual Studio 2013”](https://www.davepaquette.com/archive/2015/02/09/ensuring-intellisense-for-bower-packages-in-visual-studio-2013.aspx) by Dave Paquette
+ * [“Waiting for gulp tasks to finish in Visual Studio”](https://www.davepaquette.com/archive/2015/02/23/waiting-for-gulp-tasks-to-finish-in-visual-studio.aspx) by Dave Paquette
+ * [“Integrating Gulp and Bower with Visual Studio Online Hosted Builds”](https://www.davepaquette.com/archive/2015/04/08/integrating-gulp-and-bower-with-visual-studio-online-hosted-builds.aspx) by Dave Paquette
+ * [“Stop writing vendor prefixes”](https://www.davepaquette.com/archive/2015/04/20/stop-writing-vendor-prefixes.aspx) by Dave Paquette

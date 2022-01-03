@@ -6,20 +6,20 @@ In addition, in the BundleTransformer.Core included two debugging HTTP handlers:
 
 ```xml
 <add name="CssAssetHandler"
-	path="*.css" verb="GET"
-	type="BundleTransformer.Core.HttpHandlers.CssAssetHandler, BundleTransformer.Core"
-	resourceType="File" preCondition="" />
+  path="*.css" verb="GET"
+  type="BundleTransformer.Core.HttpHandlers.CssAssetHandler, BundleTransformer.Core"
+  resourceType="File" preCondition="" />
 <add name="JsAssetHandler"
-	path="*.js" verb="GET"
-	type="BundleTransformer.Core.HttpHandlers.JsAssetHandler, BundleTransformer.Core"
-	resourceType="File" preCondition="" />
+  path="*.js" verb="GET"
+  type="BundleTransformer.Core.HttpHandlers.JsAssetHandler, BundleTransformer.Core"
+  resourceType="File" preCondition="" />
 ```
 
-To use these debugging HTTP handlers in the IIS Classic mode (this also applies to the XSP web server for [Mono](http://www.mono-project.com/)), you need add to the `/configuration/system.web/httpHandlers` element the following code:
+To use these debugging HTTP handlers in the IIS Classic mode (this also applies to the XSP web server for [Mono](https://www.mono-project.com/)), you need add to the `/configuration/system.web/httpHandlers` element the following code:
 
 ```xml
 <add path="*.css" verb="GET"
-	type="BundleTransformer.Core.HttpHandlers.CssAssetHandler, BundleTransformer.Core" />
+  type="BundleTransformer.Core.HttpHandlers.CssAssetHandler, BundleTransformer.Core" />
 <add path="*.js" verb="GET"
-	type="BundleTransformer.Core.HttpHandlers.JsAssetHandler, BundleTransformer.Core" />
+  type="BundleTransformer.Core.HttpHandlers.JsAssetHandler, BundleTransformer.Core" />
 ```
