@@ -155,7 +155,9 @@ Default settings of the Bundle Transformer with all installed modules is equival
       <jsEngine name="" />
     </less>
     <sassAndScss useNativeMinification="false" indentType="Space" indentWidth="2"
-      lineFeedType="CrLf" precision="5" sourceComments="false" />
+      lineFeedType="CrLf" severity="0">
+      <jsEngine name="" />
+    </sassAndScss>
     <coffeeScript bare="true">
       <jsEngine name="" />
     </coffeeScript>
