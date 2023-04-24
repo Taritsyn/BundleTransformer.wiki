@@ -163,7 +163,7 @@ Default settings of the Bundle Transformer with all installed modules is equival
     </coffeeScript>
     <typeScript allowUnreachableCode="false" allowUnusedLabels="false"
       alwaysStrict="false" downlevelIteration="false" exactOptionalPropertyTypes="false"
-      forceConsistentCasingInFileNames="false" keyofStringsOnly="false"
+      forceConsistentCasingInFileNames="true" ignoreDeprecations="" keyofStringsOnly="false"
       newLine="CrLf" noEmit="false" noEmitHelpers="false"
       noEmitOnError="false" noErrorTruncation="false" noFallthroughCasesInSwitch="false"
       noImplicitAny="false" noImplicitOverride="false" noImplicitReturns="false"
@@ -176,7 +176,7 @@ Default settings of the Bundle Transformer with all installed modules is equival
       strictPropertyInitialization="false" stripInternal="false"
       suppressExcessPropertyErrors="false" suppressImplicitAnyIndexErrors="false"
       suppressTypeCheckingErrors="false"
-      target="EcmaScript3" transpileOnly="false"
+      target="EcmaScript5" transpileOnly="false"
       useDefineForClassFields="false" useUnknownInCatchVariables="false">
       <jsEngine name="" />
     </typeScript>
