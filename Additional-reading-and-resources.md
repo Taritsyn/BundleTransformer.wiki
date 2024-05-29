@@ -1,10 +1,10 @@
 ## Microsoft ASP.NET Web Optimization Framework
 
- * [“.NET Bundling &amp; Minification &ndash; 10 Key Notes”](http://blog.travisgosselin.com/net-bundling-minification-top-10-keys/) by Travis J. Gosselin
+ * [“.NET Bundling &amp; Minification &ndash; 10 Key Notes”](https://travisgosselin.com/net-bundling-minification-top-10-keys/) by Travis J. Gosselin
  * [“Extending the ASP.NET Optimization Framework”](https://remy.supertext.ch/2013/02/extending-the-asp-net-optimization-framework/) by Andrew Jameson
  * [“Sorting a ScriptBundle based on /// &lt;reference /&gt; tags”](https://shaneandersonxp.wordpress.com/2013/02/) by Shane S. Anderson
- * [“Bundling with SourceURL for Dynamically Loaded Scripts”](http://blog.travisgosselin.com/bundling-sourceurl-dynamically-loaded-scripts/) by Travis J. Gosselin
- * [“Bundling Resource Files to JavaScript”](http://blog.travisgosselin.com/bundling-resource-files-to-javascript/) by Travis J. Gosselin
+ * [“Bundling with SourceURL for Dynamically Loaded Scripts”](https://travisgosselin.com/bundling-sourceurl-dynamically-loaded-scripts/) by Travis J. Gosselin
+ * [“Bundling Resource Files to JavaScript”](https://travisgosselin.com/bundling-resource-files-to-javascript/) by Travis J. Gosselin
  * [“ASP.NET Bundling/Minification and Embedded Resources”](https://dzone.com/articles/aspnet-bundlingminification) by Imran Baloch
 
 ## Bundle Transformer
@@ -23,7 +23,7 @@
 
  * [“Introducing Gulp, Grunt, Bower, and npm support for Visual Studio”](https://www.hanselman.com/blog/introducing-gulp-grunt-bower-and-npm-support-for-visual-studio) by Scott Hanselman
  * [“Grunt and Gulp Intellisense in Visual Studio 2013”](https://www.madskristensen.net/blog/grunt-and-gulp-intellisense-in-visual-studio-2013) by Mads Kristensen
- * [“Grunt and Gulp: Task Runners”](https://projectsaas-document.readthedocs.io/zh_CN/latest/client-side/grunt-gulp.html) by Noel Rice
+ * [“Grunt and Gulp: Task Runners”](https://projectsaas-document.readthedocs.io/zh-cn/latest/client-side/grunt-gulp.html) by Noel Rice
  * [“Where Did My ASP.NET Bundles Go in ASP.NET 5?”](https://jeffreyfritz.com/2015/05/where-did-my-asp-net-bundles-go-in-asp-net-5/) by Jeffrey Fritz
 
 ### Grunt

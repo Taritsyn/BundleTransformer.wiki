@@ -1,4 +1,5 @@
-Recommend to move the code, that is responsible for registration of assets, from the `Global.asax` file to the `BundleConfig.cs` file and place this file in the `App_Start` directory. In the `Global.asax` file you need to leave only the code calling a method of `BundleConfig` class:
+Recommend to move the code, that is responsible for registration of assets, from the `Global.asax` file to the `BundleConfig.cs` file and place this file in the `App_Start` directory.
+In the `Global.asax` file you need to leave only the code calling a method of `BundleConfig` class:
 
 ```csharp
 using System.Web.Mvc;
@@ -76,7 +77,7 @@ namespace BundleTransformer.Example.Mvc
             bundles.Add(modernizrBundle);
 
             var jQueryBundle = new Bundle("~/Bundles/Jquery",
-                "http://ajax.aspnetcdn.com/ajax/jQuery/jquery-1.11.1.min.js");
+                "https://ajax.aspnetcdn.com/ajax/jQuery/jquery-3.7.1.min.js");
             jQueryBundle.Include("~/Scripts/jquery-{version}.js");
             jQueryBundle.Builder = nullBuilder;
             jQueryBundle.Transforms.Add(scriptTransformer);
@@ -122,15 +123,23 @@ namespace BundleTransformer.Example.Mvc
 }
 ```
 
-`NullBuilder` class is responsible for prevention of early applying of the item transformations and combining of code. `StyleTransformer` and `ScriptTransformer` classes produce processing of stylesheets and scripts. `NullOrderer` class disables the built-in sorting mechanism and save assets sorted in the order they are declared.
+`NullBuilder` class is responsible for prevention of early applying of the item transformations and combining of code.
+`StyleTransformer` and `ScriptTransformer` classes produce processing of stylesheets and scripts.
+`NullOrderer` class disables the built-in sorting mechanism and save assets sorted in the order they are declared.
 
-In debug mode the `CustomBundleResolver` class adds to URLs of individual assets a query string parameter, that contains the virtual path of bundle. Debugging HTTP handlers use this query string parameter for apply to asset a item transformations, translator and postprocessors (`UseInDebugMode`property of postprocessor must be equals to `true`) from corresponding bundle. In order to these transformations (item transformations and postprocessors) can be applied to individual CSS and JS assets need to register the `CssAssetHandler` and `JsAssetHandler` debugging HTTP handlers in `Web.config` file.
+In debug mode the `CustomBundleResolver` class adds to URLs of individual assets a query string parameter, that contains the virtual path of bundle.
+Debugging HTTP handlers use this query string parameter for apply to asset a item transformations, translator and postprocessors (`UseInDebugMode`property of postprocessor must be equals to `true`) from corresponding bundle.
+In order to these transformations (item transformations and postprocessors) can be applied to individual CSS and JS assets need to register the `CssAssetHandler` and `JsAssetHandler` debugging HTTP handlers in `Web.config` file.
 
-Bundle Transformer is not recommended to use together with the `StyleBundle` and `ScriptBundle` classes, because these classes already contain transformations (instances of the built-in minifier-transformations: `CssMinify` and `JsMinify`). If you are in this situation plug the Bundle Transformer minifiers-modules (for example, [BundleTransformer.MicrosoftAjax](/Taritsyn/BundleTransformer/wiki/Microsoft-Ajax) or [BundleTransformer.Yui](/Taritsyn/BundleTransformer/wiki/YUI)), then it will lead to a double minification of code. In addition, minifier-modules of the Bundle Transformer do not produce the re-minification of code of pre-minified assets (for example, files with the extension `*.min.js` and `*.min.css`), that speeds up the process of optimization.
+Bundle Transformer is not recommended to use together with the `StyleBundle` and `ScriptBundle` classes, because these classes already contain transformations (instances of the built-in minifier-transformations: `CssMinify` and `JsMinify`).
+If you are in this situation plug the Bundle Transformer minifiers-modules (for example, [BundleTransformer.MicrosoftAjax](/Taritsyn/BundleTransformer/wiki/Microsoft-Ajax) or [BundleTransformer.Yui](/Taritsyn/BundleTransformer/wiki/YUI)), then it will lead to a double minification of code.
+In addition, minifier-modules of the Bundle Transformer do not produce the re-minification of code of pre-minified assets (for example, files with the extension `*.min.js` and `*.min.css`), that speeds up the process of optimization.
 
-You also need to understand, that when you plug instances of the `StyleTransformer` and `ScriptTransformer` classes, then you plug in a set of transformations (choice between debug and pre-minified versions of files, translation code from the intermediate languages, postprocessing, runtime code minification and code combining). A set of transformations depends on what the modules of Bundle Transformer you have installed and settings you have specified in the `Web.config` file.
+You also need to understand, that when you plug instances of the `StyleTransformer` and `ScriptTransformer` classes, then you plug in a set of transformations (choice between debug and pre-minified versions of files, translation code from the intermediate languages, postprocessing, runtime code minification and code combining).
+A set of transformations depends on what the modules of Bundle Transformer you have installed and settings you have specified in the `Web.config` file.
 
-Also note, that the `CssMinify` and `JsMinify` was created on the basis of the [Microsoft Ajax Minifier](https://www.nuget.org/packages/AjaxMin). Therefore, as a their replacement you can use minifier-module the BundleTransformer.MicrosoftAjax, which supports a newer version of the Microsoft Ajax Minifier algorithm and allows you to make a more fine-tuning of this algorithm.
+Also note, that the `CssMinify` and `JsMinify` was created on the basis of the [Microsoft Ajax Minifier](https://github.com/microsoft/ajaxmin).
+Therefore, as a their replacement you can use minifier-module the BundleTransformer.MicrosoftAjax, which supports a newer version of the Microsoft Ajax Minifier algorithm and allows you to make a more fine-tuning of this algorithm.
 
 Above code can be a bit shorter, if you will use the `CustomStyleBundle` and `CustomScriptBundle` classes:
 
@@ -182,7 +191,7 @@ namespace BundleTransformer.Example.Mvc
             bundles.Add(modernizrBundle);
 
             var jQueryBundle = new CustomScriptBundle("~/Bundles/Jquery",
-                "http://ajax.aspnetcdn.com/ajax/jQuery/jquery-1.11.1.min.js");
+                "https://ajax.aspnetcdn.com/ajax/jQuery/jquery-3.7.1.min.js");
             jQueryBundle.Include("~/Scripts/jquery-{version}.js");
             jQueryBundle.Orderer = nullOrderer;
             jQueryBundle.CdnFallbackExpression = "window.jquery";
@@ -222,7 +231,8 @@ namespace BundleTransformer.Example.Mvc
 }
 ```
 
-`CustomStyleBundle` and `CustomScriptBundle` classes are analogues of the `StyleBundle` and `ScriptBundle` classes, oriented to work with the Bundle Transformer. `CustomStyleBundle` class uses the `StyleTransformer` as transformation by default and the `NullBuilder` as builder by default, and `CustomScriptBundle` class uses the `ScriptTransformer` as transformation by default and the `NullBuilder` as builder by default.
+`CustomStyleBundle` and `CustomScriptBundle` classes are analogues of the `StyleBundle` and `ScriptBundle` classes, oriented to work with the Bundle Transformer.
+`CustomStyleBundle` class uses the `StyleTransformer` as transformation by default and the `NullBuilder` as builder by default, and `CustomScriptBundle` class uses the `ScriptTransformer` as transformation by default and the `NullBuilder` as builder by default.
 
 Example of `_Layout.cshtml`:
 

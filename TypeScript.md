@@ -1,12 +1,15 @@
-[BundleTransformer.TypeScript](https://www.nuget.org/packages/BundleTransformer.TypeScript) contains one translator-adapter - `TypeScriptTranslator` (supports the [TypeScript](https://www.typescriptlang.org/) version 5.3.3). This adapter makes translation of TypeScript code to JS code. Also contains the `TypeScriptAssetHandler` debugging HTTP handler, which is responsible for text output of translated TypeScript asset.
+[BundleTransformer.TypeScript](https://www.nuget.org/packages/BundleTransformer.TypeScript) contains one translator-adapter - `TypeScriptTranslator` (supports the [TypeScript](https://www.typescriptlang.org/) version 5.4.5).
+This adapter makes translation of TypeScript code to JS code.
+Also contains the `TypeScriptAssetHandler` debugging HTTP handler, which is responsible for text output of translated TypeScript asset.
 
 BundleTransformer.TypeScript does not support external modules (CommonJS, AMD, SystemJS, UMD and ES6 modules).
 
-As a JS engine is used the [JavaScript Engine Switcher](https://github.com/Taritsyn/JavaScriptEngineSwitcher) library. For correct working of this module, you need to install one of the following NuGet packages:
+As a JS engine is used the [JavaScript Engine Switcher](https://github.com/Taritsyn/JavaScriptEngineSwitcher) library.
+For correct working of this module, you need to install one of the following NuGet packages:
 
  * [JavaScriptEngineSwitcher.ChakraCore](https://www.nuget.org/packages/JavaScriptEngineSwitcher.ChakraCore)
  * [JavaScriptEngineSwitcher.Jint](https://www.nuget.org/packages/JavaScriptEngineSwitcher.Jint)
- * [JavaScriptEngineSwitcher.Msie](https://www.nuget.org/packages/JavaScriptEngineSwitcher.Msie)
+ * [JavaScriptEngineSwitcher.Msie](https://www.nuget.org/packages/JavaScriptEngineSwitcher.Msie) (only in the Chakra modes)
  * [JavaScriptEngineSwitcher.V8](https://www.nuget.org/packages/JavaScriptEngineSwitcher.V8)
 
 After package is installed and [JS engine is registered](https://github.com/Taritsyn/JavaScriptEngineSwitcher/wiki/Registration-of-JS-engines), need set a name of JS engine (for example, `MsieJsEngine`) to the `name` attribute of `/configuration/bundleTransformer/typeScript/jsEngine` configuration element in the `Web.config` file.
@@ -31,7 +34,7 @@ module TranslatorBadges {
 }
 ```
 
-If you are add TypeScript files to the bundle by using the `IncludeDirectory` method, then I recommend you to use instance of the `ScriptDependencyOrderer` class from the [Arraybracket.Bundling](https://github.com/ander-nz/bundling) project as a bundle orderer:
+If you are add TypeScript files to the bundle by using the `IncludeDirectory` method, then I recommend you to use instance of the `ScriptDependencyOrderer` class from the [Arraybracket.Bundling](https://www.nuget.org/packages/Arraybracket.Bundling) project as a bundle orderer:
 
 ```csharp
 namespace BundleTransformer.Example.Mvc
