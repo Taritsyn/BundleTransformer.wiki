@@ -156,7 +156,6 @@ Default settings of the Bundle Transformer with all installed modules is equival
     </less>
     <sassAndScss useNativeMinification="false"
       fatalDeprecations="" futureDeprecations=""
-      indentType="Space" indentWidth="2" lineFeedType="CrLf"
       quietDependencies="false" silenceDeprecations=""
       severity="0">
       <jsEngine name="" />
